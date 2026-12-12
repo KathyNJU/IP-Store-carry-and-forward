@@ -31,6 +31,10 @@ The evaluated implementation provides SRv6-assisted store-carry-and-forward mech
 
 The prototype uses software link emulation. It does not establish operation over physical space links, orbital contact prediction, dynamic routing optimization, QoS guarantees, IPsec protection, or the architectural intelligence framework. ARM execution has not been validated.
 
+## Related publication
+
+An earlier conference paper reports part of the work underlying this prototype: [“SRv6 Based Store-Carry-and-Forward Networking for Deep Space”](https://ieeexplore.ieee.org/abstract/document/10985507) (FCN 2024).
+
 ## License
 
 This repository contains components under multiple licenses. Licensing applies on a per-component and per-file basis.
